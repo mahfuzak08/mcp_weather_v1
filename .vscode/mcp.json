@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "my_weather_server": {
+      "command": "node",
+      "args": ["${workspaceFolder}/build/index.js"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "NODE_ENV": "development",
+        "PORT": "3000"
+      }
+    }
+  }
+}
